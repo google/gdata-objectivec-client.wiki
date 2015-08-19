@@ -3,8 +3,8 @@
 
 ## Introduction ##
 
-The [GTM OAuth 2 controllers](http://code.google.com/p/gtm-oauth2/) are
-described [here](http://code.google.com/p/gtm-oauth2/wiki/Introduction).
+The [GTM OAuth 2 controllers](https://github.com/google/gtm-oauth2) are
+described [here](https://github.com/google/gtm-oauth2/wiki).
 
 ## More Information ##
 

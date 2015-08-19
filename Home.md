@@ -39,7 +39,7 @@ provided via mobile phone. Authentication can be done in one of two ways:
 - OAuth 2 is an industry-standard protocol for allowing the server to
   authenticate the user by providing html login pages. The Google Data API
   library can use the authorization object provided by the
-  [GTM OAuth 2 controllers](http://code.google.com/p/gtm-oauth2/). See the
+  [GTM OAuth 2 controllers](https://github.com/google/gtm-oauth2). See the
   example applications for Calendar, Docs, or YouTube for a demonstration of
   OAuth 2 sign-in. OAuth 2 is the recommended method for supporting sign-in.
 - ClientLogin is an older Google-specific protocol for signing in users by
@@ -358,7 +358,7 @@ The callback can then access the data:
 
   id myCallbackData = [ticket propertyForKey:@"myCallbackData"];
   ...
-  }
+}
 ```
 
 
@@ -617,7 +617,7 @@ NSArray *modes = [NSArray arrayWithObjects:
 ## Authentication errors ##
 
 If your application authenticates the user via
-[OAuth 2 controller](http://code.google.com/p/gtm-oauth2/), then no additional
+[OAuth 2 controller](https://github.com/google/gtm-oauth2), then no additional
 handling of authentication errors is needed: invalid username and password,
 captchas, and 2-step verification are handled automatically.
 
