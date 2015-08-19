@@ -6,11 +6,6 @@ framework, suitable for inclusion in a Mac application bundle's Frameworks
 folder, and as a static library for iPhone applications.  Alternatively, the
 sources may also be compiled directly into a Mac or an iPhone application.
 
-## Checking Out Sources ##
-
-Check out the top-of-trunk sources using the command line sources shown
-[here](http://code.google.com/p/gdata-objectivec-client/source/checkout).
-
 ## Linking to the Mac OS X Framework ##
 
 To add the framework to an Xcode project, drag GData.framework to the project's

@@ -845,9 +845,7 @@ finishedWithServiceDocument:(GDataAtomServiceDocument *)serviceDoc
 ## Performance and Memory Improvements ##
 
 Once your application successfully works with Google Data APIs, review the tips
-on the [Performance
-Tuning](http://code.google.com/p/gdata-objectivec-client/wiki/PerformanceTuning)
-page.
+on the [Performance Tuning](PerformanceTuning) page.
 
 ## Questions and Comments ##
 
